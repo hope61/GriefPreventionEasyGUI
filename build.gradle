@@ -20,10 +20,17 @@ repositories {
 }
 
 dependencies {
-    compileOnly("io.papermc.paper:paper-api:1.21.11-R0.1-SNAPSHOT")
+    compileOnly("io.papermc.paper:paper-api:26.4.1.build.90-beta")
     compileOnly("com.github.GriefPrevention:GriefPrevention:18.0.0")
     implementation("xyz.xenondevs.invui:invui:2.0.0-beta.5")
     implementation("org.bstats:bstats-bukkit:3.2.1")
+}
+
+configurations.compileClasspath {
+    attributes.attribute(
+        org.gradle.api.attributes.java.TargetJvmVersion.TARGET_JVM_VERSION_ATTRIBUTE,
+        25
+    )
 }
 
 shadowJar {
@@ -46,7 +53,7 @@ jar.enabled = false
 
 tasks {
     runServer {
-        minecraftVersion("1.21.11")
+        minecraftVersion("26.4.1")
     }
 }
 

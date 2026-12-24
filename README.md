@@ -20,9 +20,9 @@ New players get a one-time clickable onboarding message on join.
 
 ## Requirements
 
-- Paper 1.21+ (or any Paper fork)
+- Paper 1.21 through 26.4.1 (or any compatible Paper fork)
 - [GriefPrevention](https://github.com/GriefPrevention/GriefPrevention)
-- Java 21+
+- Java 21+ (Java 25+ required only for building against the 26.4.1 API)
 
 ## Installation
 
