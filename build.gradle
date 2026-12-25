@@ -22,15 +22,8 @@ repositories {
 dependencies {
     compileOnly("io.papermc.paper:paper-api:26.4.1.build.90-beta")
     compileOnly("com.github.GriefPrevention:GriefPrevention:18.0.0")
-    implementation("xyz.xenondevs.invui:invui:2.0.0-beta.5")
+    implementation("xyz.xenondevs.invui:invui:2.6.0")
     implementation("org.bstats:bstats-bukkit:3.2.1")
-}
-
-configurations.compileClasspath {
-    attributes.attribute(
-        org.gradle.api.attributes.java.TargetJvmVersion.TARGET_JVM_VERSION_ATTRIBUTE,
-        25
-    )
 }
 
 shadowJar {
@@ -57,7 +50,7 @@ tasks {
     }
 }
 
-def targetJavaVersion = 21
+def targetJavaVersion = 25
 java {
     def javaVersion = JavaVersion.toVersion(targetJavaVersion)
     sourceCompatibility = javaVersion
